@@ -73,8 +73,8 @@ To measure and improve the performance, accessibility, best practices and SEO of
 ## 6. WAVE Results
 - Errors: 0
 - Contrast Errors: 0
-- Alerts: 4
-- AIM Score: 9.9/10
+- Alerts: 0
+- AIM Score: 10/10
 
 ## 7. Conclusion
 This audit helped me understand website optimization, accessibility testing, image compression, SEO and performance measurement.
